@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Virtual Environment
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Project specific
+*.png
+*.jpg
+*.jpeg
+wordcloud_*.png
+
+# Gradio
+flagged/
+gradio_cached_examples/
+
+# Claude
+.claude/
+
+# UV
+.ruff_cache/
