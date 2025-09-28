@@ -4,7 +4,6 @@ import matplotlib.pyplot as plt
 from io import BytesIO
 from PIL import Image
 import datetime
-from collections import Counter
 import pandas as pd
 
 
